@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-paper: #f7f7fb;
+  --color-ink: #17163a;
+  --color-muted: #56556f;
+  --color-line: #e2e1ee;
+  --color-brand: #4b3fd1;
+  --color-brand-dark: #3a2fae;
+  --color-brand-soft: #efedfc;
+}
+
+body {
+  @apply bg-paper font-sans text-ink antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+input[type="search"]::-webkit-search-cancel-button {
+  display: none;
+}
